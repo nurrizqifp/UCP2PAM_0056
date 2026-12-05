@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ternak-fe"
+rootProject.name = "TernakKU"
 include(":app")
