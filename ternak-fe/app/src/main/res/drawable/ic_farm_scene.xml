@@ -1,0 +1,123 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="150dp"
+    android:viewportWidth="360"
+    android:viewportHeight="150">
+
+    <!-- Latar langit kertas -->
+    <path
+        android:fillColor="#F2EDE2"
+        android:pathData="M0,0 L360,0 L360,150 L0,150 Z" />
+
+    <!-- Matahari -->
+    <path
+        android:fillColor="#D9A441"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="1.8"
+        android:pathData="M304,34 A15,15 0 1,1 303.9,34 Z" />
+
+    <!-- Awan tipis -->
+    <path
+        android:fillColor="#E7DFCC"
+        android:strokeColor="#CFC9A8"
+        android:strokeWidth="1.5"
+        android:pathData="M48,38 C48,32 54,28 60,30 C64,24 75,25 78,32 C84,32 88,36 86,41 L50,41 C47,41 46,39 48,38 Z" />
+
+    <!-- Bukit belakang -->
+    <path
+        android:fillColor="#7E9A5A"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="1.8"
+        android:pathData="M0,104 Q75,70 165,96 T360,88 L360,150 L0,150 Z" />
+
+    <!-- Padang rumput depan -->
+    <path
+        android:fillColor="#3E5A2A"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="1.8"
+        android:pathData="M0,116 Q130,102 240,114 T360,110 L360,150 L0,150 Z" />
+
+    <!-- Pohon kiri -->
+    <path
+        android:fillColor="#5E6B4E"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="1.8"
+        android:pathData="M56,96 L62,96 L62,120 L56,120 Z" />
+    <path
+        android:fillColor="#7E9A5A"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2"
+        android:pathData="M42,88 C38,76 48,66 59,68 C70,66 80,76 76,88 C74,97 65,100 59,98 C53,100 44,97 42,88 Z" />
+
+    <!-- Silo di samping lumbung -->
+    <path
+        android:fillColor="#E7DFCC"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2"
+        android:pathData="M214,66 L246,66 L246,118 L214,118 Z" />
+    <path
+        android:fillColor="#5E6B4E"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2"
+        android:pathData="M214,66 C214,50 246,50 246,66 Z" />
+    <path
+        android:strokeColor="#CFC9A8"
+        android:strokeWidth="1.6"
+        android:pathData="M215,82 L245,82 M215,96 L245,96" />
+
+    <!-- Lumbung merah -->
+    <path
+        android:fillColor="#8E2C1D"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M132,76 L176,46 L220,76 L220,120 L132,120 Z" />
+    <!-- Garis atap lumbung -->
+    <path
+        android:fillColor="#1F2A17"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M126,79 L176,44 L226,79" />
+    <!-- Pintu lumbung silang -->
+    <path
+        android:fillColor="#F2EDE2"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2"
+        android:pathData="M160,88 L192,88 L192,120 L160,120 Z" />
+    <path
+        android:strokeColor="#8E2C1D"
+        android:strokeWidth="2"
+        android:pathData="M160,88 L192,120 M192,88 L160,120 M176,88 L176,120" />
+    <!-- Jendela loteng lumbung -->
+    <path
+        android:fillColor="#E8DCB0"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="1.8"
+        android:pathData="M169,63 L183,63 L183,75 L169,75 Z" />
+
+    <!-- Pohon kanan -->
+    <path
+        android:fillColor="#5E6B4E"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="1.8"
+        android:pathData="M294,94 L300,94 L300,118 L294,118 Z" />
+    <path
+        android:fillColor="#3E5A2A"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2"
+        android:pathData="M281,84 C278,73 288,63 297,65 C307,63 316,73 313,84 C311,93 303,96 297,94 C291,96 283,93 281,84 Z" />
+
+    <!-- Pagar kayu latar depan -->
+    <path
+        android:fillColor="#E8DCB0"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="1.6"
+        android:pathData="M0,126 L360,126 L360,130 L0,130 Z M0,137 L360,137 L360,141 L0,141 Z" />
+    <path
+        android:fillColor="#E7DFCC"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="1.8"
+        android:pathData="M22,120 L28,120 L28,148 L22,148 Z M78,120 L84,120 L84,148 L78,148 Z M134,120 L140,120 L140,148 L134,148 Z M190,120 L196,120 L196,148 L190,148 Z M246,120 L252,120 L252,148 L246,148 Z M302,120 L308,120 L308,148 L302,148 Z" />
+</vector>

@@ -1,0 +1,73 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="80dp"
+    android:viewportWidth="100"
+    android:viewportHeight="80">
+
+    <!-- Bulu ekor berlapis -->
+    <path
+        android:fillColor="#3E5A2A"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M34,37 C23,24 14,26 17,37 C22,38 28,41 33,44 Z" />
+    <path
+        android:fillColor="#8E2C1D"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M33,41 C21,36 14,41 19,48 C24,49 29,48 34,47 Z" />
+
+    <!-- Kaki -->
+    <path
+        android:strokeColor="#D9A441"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M45,56 L44,68 M40,68 L48,68 M56,56 L57,68 M53,68 L61,68" />
+
+    <!-- Jengger merah -->
+    <path
+        android:fillColor="#8E2C1D"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M61,21 C60,15 65,14 67,18 C69,13 74,15 73,20 C76,17 79,20 76,24 Z" />
+
+    <!-- Paruh -->
+    <path
+        android:fillColor="#D9A441"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M77,25 L86,28 L77,31 Z" />
+
+    <!-- Badan & Kepala Ayam -->
+    <path
+        android:fillColor="#E8DCB0"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M32,42 C34,35 45,34 55,35 C58,28 62,21 69,21 C75,21 78,26 77,32 C76,37 73,41 72,46 C71,54 61,59 49,59 C38,59 30,51 32,42 Z" />
+
+    <!-- Sayap -->
+    <path
+        android:fillColor="#D9A441"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.1"
+        android:strokeLineJoin="round"
+        android:pathData="M41,41 C48,39 58,41 61,47 C56,52 45,53 39,48 C37,45 38,42 41,41 Z" />
+
+    <!-- Pial merah -->
+    <path
+        android:fillColor="#8E2C1D"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M74,31 C77,32 78,37 74,38 C71,37 72,33 74,31 Z" />
+
+    <!-- Mata -->
+    <path
+        android:fillColor="#1F2A17"
+        android:pathData="M71,26 A1.5,1.5 0 1,1 70.9,26 Z" />
+</vector>

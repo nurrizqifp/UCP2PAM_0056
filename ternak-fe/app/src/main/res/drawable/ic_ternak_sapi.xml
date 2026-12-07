@@ -1,0 +1,103 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="80dp"
+    android:viewportWidth="100"
+    android:viewportHeight="80">
+
+    <!-- Ekor -->
+    <path
+        android:pathData="M21,36 C15,38 14,47 16,55"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#1F2A17"
+        android:pathData="M14,54 L18,54 L17,60 L13,58 Z" />
+
+    <!-- Kaki belakang (lapisan belakang) -->
+    <path
+        android:fillColor="#E7DFCC"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M29,51 L29,68 L34,68 L35,51 Z" />
+    <path
+        android:fillColor="#E7DFCC"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M56,51 L56,68 L61,68 L62,51 Z" />
+
+    <!-- Badan Sapi -->
+    <path
+        android:fillColor="#F2EDE2"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M21,34 C21,26 28,23 44,24 C56,24 63,25 68,28 L68,49 C64,53 54,54 42,54 C28,54 21,50 21,34 Z" />
+
+    <!-- Bercak Sapi -->
+    <path
+        android:fillColor="#1F2A17"
+        android:pathData="M34,25 C39,25 43,29 41,34 C39,38 33,38 31,34 C29,30 31,26 34,25 Z" />
+    <path
+        android:fillColor="#1F2A17"
+        android:pathData="M49,37 C54,36 58,40 57,45 C56,49 50,50 47,46 C45,42 46,38 49,37 Z" />
+
+    <!-- Kaki depan (lapisan depan) -->
+    <path
+        android:fillColor="#F2EDE2"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M23,49 L23,69 L29,69 L30,50 Z" />
+    <path
+        android:fillColor="#F2EDE2"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M61,48 L61,69 L67,69 L67,48 Z" />
+    <!-- Kuku -->
+    <path
+        android:fillColor="#1F2A17"
+        android:pathData="M23,66 L29,66 L29,69 L23,69 Z M61,66 L67,66 L67,69 L61,69 Z" />
+
+    <!-- Tanduk & Telinga -->
+    <path
+        android:fillColor="#D9A441"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M71,22 C69,17 72,14 75,15 C74,18 74,21 75,23 Z" />
+    <path
+        android:fillColor="#E7DFCC"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M67,26 C62,25 60,28 63,31 C66,32 68,30 69,28 Z" />
+
+    <!-- Kepala Sapi -->
+    <path
+        android:fillColor="#F2EDE2"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M66,24 C70,21 78,22 83,27 L86,36 C86,41 81,43 75,43 C70,43 66,39 66,33 Z" />
+
+    <!-- Moncong -->
+    <path
+        android:fillColor="#E7DFCC"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M77,34 C83,33 88,36 88,40 C88,44 82,45 77,44 C73,43 73,36 77,34 Z" />
+
+    <!-- Mata & Lubang Hidung -->
+    <path
+        android:fillColor="#1F2A17"
+        android:pathData="M75,28 A1.7,1.7 0 1,1 74.9,28 Z" />
+    <path
+        android:fillColor="#1F2A17"
+        android:pathData="M80,38.5 A1.2,1.2 0 1,1 79.9,38.5 Z M84.5,38.5 A1.2,1.2 0 1,1 84.4,38.5 Z" />
+</vector>

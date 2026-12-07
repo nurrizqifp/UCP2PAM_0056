@@ -1,0 +1,69 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="80dp"
+    android:viewportWidth="100"
+    android:viewportHeight="80">
+
+    <!-- Ekor -->
+    <path
+        android:pathData="M19,36 C14,40 14,49 16,56"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round" />
+
+    <!-- Kaki belakang -->
+    <path
+        android:fillColor="#48533B"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M27,50 L27,68 L33,68 L34,50 Z M56,50 L56,68 L62,68 L63,50 Z" />
+
+    <!-- Badan kekar & punuk bahu -->
+    <path
+        android:fillColor="#5E6B4E"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M19,35 C20,27 29,25 42,25 C49,21 60,21 67,27 L69,48 C65,53 53,54 41,54 C27,54 19,49 19,35 Z" />
+
+    <!-- Kaki depan -->
+    <path
+        android:fillColor="#5E6B4E"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M21,48 L21,69 L28,69 L29,49 Z M60,47 L60,69 L67,69 L68,47 Z" />
+
+    <!-- Tanduk sabit lebar khas kerbau -->
+    <path
+        android:fillColor="#CFC9A8"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M67,25 C58,20 55,12 61,9 C60,14 63,19 71,22 Z" />
+    <path
+        android:fillColor="#CFC9A8"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M78,24 C86,18 89,11 83,9 C84,14 81,18 74,22 Z" />
+
+    <!-- Kepala Kerbau -->
+    <path
+        android:fillColor="#5E6B4E"
+        android:strokeColor="#1F2A17"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M66,24 C72,21 80,23 85,29 L88,38 C87,43 81,45 75,44 C69,43 65,37 66,24 Z" />
+
+    <!-- Moncong lebar -->
+    <path
+        android:fillColor="#1F2A17"
+        android:pathData="M78,36 C83,35 88,37 88,41 C88,44 82,45 78,44 C74,43 75,37 78,36 Z" />
+
+    <!-- Mata -->
+    <path
+        android:fillColor="#F2EDE2"
+        android:pathData="M75,29 A1.6,1.6 0 1,1 74.9,29 Z" />
+</vector>
