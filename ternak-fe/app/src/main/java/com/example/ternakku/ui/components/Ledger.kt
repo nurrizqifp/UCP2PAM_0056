@@ -455,7 +455,7 @@ fun EmptyNote(
     actionLabel: String? = null,
     onAction: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
-    @DrawableRes illustrationRes: Int? = R.drawable.ic_ternak_sapi,
+    @DrawableRes illustrationRes: Int? = R.drawable.ternak_sapi,
 ) {
     Column(
         modifier = modifier

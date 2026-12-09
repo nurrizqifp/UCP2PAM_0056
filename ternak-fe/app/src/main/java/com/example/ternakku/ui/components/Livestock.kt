@@ -54,12 +54,12 @@ private val SoldGrassGray = Color(0xFFB5B2A8)
 fun jenisIcon(jenis: String): Int {
     val normalized = jenis.trim().lowercase()
     return when {
-        "kambing" in normalized -> R.drawable.ic_ternak_kambing
-        "domba" in normalized -> R.drawable.ic_ternak_domba
-        "kerbau" in normalized -> R.drawable.ic_ternak_kerbau
-        "ayam" in normalized -> R.drawable.ic_ternak_ayam
-        "bebek" in normalized || "itik" in normalized -> R.drawable.ic_ternak_bebek
-        else -> R.drawable.ic_ternak_sapi
+        "kambing" in normalized -> R.drawable.ternak_kambing
+        "domba" in normalized -> R.drawable.ternak_domba
+        "kerbau" in normalized -> R.drawable.ternak_kerbau
+        "ayam" in normalized -> R.drawable.ternak_ayam
+        "bebek" in normalized || "itik" in normalized -> R.drawable.ternak_bebek
+        else -> R.drawable.ternak_sapi
     }
 }
 

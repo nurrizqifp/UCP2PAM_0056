@@ -84,7 +84,7 @@ fun LoginScreen(
 
         Spacer(modifier = Modifier.height(16.dp))
         Image(
-            painter = painterResource(id = R.drawable.ic_farm_scene),
+            painter = painterResource(id = R.drawable.farm_scene),
             contentDescription = "Ilustrasi kandang TernakKU",
             contentScale = ContentScale.Crop,
             modifier = Modifier

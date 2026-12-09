@@ -8,14 +8,14 @@ class LivestockTest {
 
     @Test
     fun jenisIcon_mapsKnownTypesAndFallsBackToSapi() {
-        assertEquals(R.drawable.ic_ternak_sapi, jenisIcon("Sapi Limosin"))
-        assertEquals(R.drawable.ic_ternak_kambing, jenisIcon("Kambing Etawa"))
-        assertEquals(R.drawable.ic_ternak_domba, jenisIcon("Domba Garut"))
-        assertEquals(R.drawable.ic_ternak_kerbau, jenisIcon("Kerbau Lumpur"))
-        assertEquals(R.drawable.ic_ternak_ayam, jenisIcon("Ayam Kampung"))
-        assertEquals(R.drawable.ic_ternak_bebek, jenisIcon("Bebek Peking"))
-        assertEquals(R.drawable.ic_ternak_bebek, jenisIcon("Itik Bali"))
-        assertEquals(R.drawable.ic_ternak_sapi, jenisIcon(""))
-        assertEquals(R.drawable.ic_ternak_sapi, jenisIcon("Kelinci"))
+        assertEquals(R.drawable.ternak_sapi, jenisIcon("Sapi Limosin"))
+        assertEquals(R.drawable.ternak_kambing, jenisIcon("Kambing Etawa"))
+        assertEquals(R.drawable.ternak_domba, jenisIcon("Domba Garut"))
+        assertEquals(R.drawable.ternak_kerbau, jenisIcon("Kerbau Lumpur"))
+        assertEquals(R.drawable.ternak_ayam, jenisIcon("Ayam Kampung"))
+        assertEquals(R.drawable.ternak_bebek, jenisIcon("Bebek Peking"))
+        assertEquals(R.drawable.ternak_bebek, jenisIcon("Itik Bali"))
+        assertEquals(R.drawable.ternak_sapi, jenisIcon(""))
+        assertEquals(R.drawable.ternak_sapi, jenisIcon("Kelinci"))
     }
 }
